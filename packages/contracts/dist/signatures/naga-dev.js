@@ -1751,7 +1751,7 @@ export const signatures = {
     ]
   },
   "PKPHelper": {
-    "address": "0xDC62fcb77554229FF2d9857B25f5BB824d33aE71",
+    "address": "0x7E6D7bd04Bb0724D6431ccbABDe3553F6b73F2d4",
     "methods": {
       "claimAndMintNextAndAddAuthMethodsWithTypes": {
         "inputs": [

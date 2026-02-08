@@ -8,7 +8,7 @@ module.exports = {
         {
           "network": "develop",
           "address_hash": "0x544ac098670a266d3598B543aefBEbAb0A2C86C6",
-          "inserted_at": "2025-10-29T15:03:21Z",
+          "inserted_at": "2026-02-06T08:47:28Z",
           "ABI": [
             {
               "inputs": [
@@ -6874,7 +6874,7 @@ module.exports = {
         {
           "network": "develop",
           "address_hash": "0xDE14A0ae0a230F6593064Cc3Beb55BbB324C5A39",
-          "inserted_at": "2025-10-29T15:03:21Z",
+          "inserted_at": "2026-02-06T08:47:28Z",
           "ABI": [
             {
               "anonymous": false,
@@ -7012,7 +7012,7 @@ module.exports = {
         {
           "network": "develop",
           "address_hash": "0x5E8db2E7af793f4095c4843C8cBD87C5D8604838",
-          "inserted_at": "2025-10-29T15:03:21Z",
+          "inserted_at": "2026-02-06T08:47:28Z",
           "ABI": [
             {
               "inputs": [
@@ -8066,7 +8066,7 @@ module.exports = {
         {
           "network": "develop",
           "address_hash": "0x9067d809df0CF7DaF6a9f20E39d572fee1564c8E",
-          "inserted_at": "2025-10-29T15:03:21Z",
+          "inserted_at": "2026-02-06T08:47:28Z",
           "ABI": [
             {
               "inputs": [
@@ -9200,7 +9200,7 @@ module.exports = {
         {
           "network": "develop",
           "address_hash": "0xB144B88514316a2f155D22937C76795b8fC9aDCd",
-          "inserted_at": "2025-10-29T15:03:21Z",
+          "inserted_at": "2026-02-06T08:47:28Z",
           "ABI": [
             {
               "inputs": [
@@ -10627,8 +10627,8 @@ module.exports = {
       "contracts": [
         {
           "network": "develop",
-          "address_hash": "0xDC62fcb77554229FF2d9857B25f5BB824d33aE71",
-          "inserted_at": "2025-10-29T15:03:21Z",
+          "address_hash": "0x7E6D7bd04Bb0724D6431ccbABDe3553F6b73F2d4",
+          "inserted_at": "2026-02-06T08:47:28Z",
           "ABI": [
             {
               "inputs": [
@@ -11643,7 +11643,7 @@ module.exports = {
         {
           "network": "develop",
           "address_hash": "0x85Fa92469Ed765791818b17C926d29fA824E25Ca",
-          "inserted_at": "2025-10-29T15:03:21Z",
+          "inserted_at": "2026-02-06T08:47:28Z",
           "ABI": [
             {
               "inputs": [
@@ -12978,7 +12978,7 @@ module.exports = {
         {
           "network": "develop",
           "address_hash": "0x59702788e7C72dc221880337447657d19508682f",
-          "inserted_at": "2025-10-29T15:03:21Z",
+          "inserted_at": "2026-02-06T08:47:28Z",
           "ABI": [
             {
               "inputs": [
@@ -13142,7 +13142,7 @@ module.exports = {
         {
           "network": "develop",
           "address_hash": "0x9DE9c6Ef842faC3Dd52c38BC9B6c0EC48482358d",
-          "inserted_at": "2025-10-29T15:03:21Z",
+          "inserted_at": "2026-02-06T08:47:28Z",
           "ABI": [
             {
               "inputs": [],
@@ -13379,7 +13379,7 @@ module.exports = {
         {
           "network": "develop",
           "address_hash": "0x2F202f846CBB27Aa5EbE6b9cfad50D65c49c01FF",
-          "inserted_at": "2025-10-29T15:03:21Z",
+          "inserted_at": "2026-02-06T08:47:28Z",
           "ABI": [
             {
               "inputs": [
@@ -14015,7 +14015,7 @@ module.exports = {
         {
           "network": "develop",
           "address_hash": "0x81061b50a66EBB3E7F9CEbeF2b1C1A961aE858F4",
-          "inserted_at": "2025-10-29T15:03:21Z",
+          "inserted_at": "2026-02-06T08:47:28Z",
           "ABI": [
             {
               "inputs": [
@@ -15071,7 +15071,7 @@ module.exports = {
         {
           "network": "develop",
           "address_hash": "0xa997f8DE767d59ecb47A76B421E0C5a1764dD945",
-          "inserted_at": "2025-10-29T15:03:21Z",
+          "inserted_at": "2026-02-06T08:47:28Z",
           "ABI": [
             {
               "inputs": [
