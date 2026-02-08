@@ -185,6 +185,21 @@ git commit -m "chore: release v0.0.1"
 pnpm changeset publish
 ```
 
+# Publishing a snapshot for testing. This would publish to the tag `test`.
+
+```
+pnpm changeset
+pnpm changeset version --snapshot
+pnpm build
+pnpm changeset publish --tag test --snapshot
+```
+
+Then, if everything looks good, you might want to restore the changes the snapshot made in packages/**/package.json and packages/**/CHANGELOG.md
+
+I usually run this command:
+
+`git restore $(git ls-files 'packages/**/package.json' 'packages/**/CHANGELOG.md')`
+
 # Apps
 
 This monorepo contains two apps: [Lit Auth Server](./apps/lit-auth-server/README.md) and [Lit Login Server](./apps/lit-login-server/README.md).Both apps support Docker builds.
