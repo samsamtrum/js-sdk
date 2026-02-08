@@ -1261,6 +1261,13 @@ export function createBaseModule<T, M>(config: BaseModuleConfig<T, M>) {
               }),
             });
 
+            _logger.info(
+              {
+                requestData: _requestData,
+              },
+              'executeJs:createRequest: Request data'
+            );
+
             const encryptedPayload = E2EERequestManager.encryptRequestData(
               _requestData,
               url,
