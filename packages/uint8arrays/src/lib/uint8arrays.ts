@@ -121,13 +121,13 @@ export function uint8ArrayToBase64(uint8Array: Uint8Array): string {
 
 function base64UrlPadToBase64(base64UrlPadStr: string): string {
   return (
-    base64UrlPadStr.replace('-', '+').replace('_', '/') +
+    base64UrlPadStr.replace(/-/g, '+').replace(/_/g, '/') +
     '='.repeat((4 - (base64UrlPadStr.length % 4)) % 4)
   );
 }
 
 function base64ToBase64UrlPad(base64Str: string): string {
-  return base64Str.replace('+', '-').replace('/', '_').replace(/=+$/, '');
+  return base64Str.replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 }
 
 export function uint8arrayFromString(

@@ -187,4 +187,12 @@ describe('turn to base64urlpad', () => {
 
     expect(base64).toBe('SGVsbG8sIFdvcmxkIQ');
   });
+
+  it('should replace every base64url character when encoding and decoding', () => {
+    const bytes = new Uint8Array([251, 239, 255, 251, 239, 255]);
+    const encoded = uint8arrayToString(bytes, 'base64urlpad');
+
+    expect(encoded).toBe('--__--__');
+    expect(uint8arrayFromString(encoded, 'base64urlpad')).toEqual(bytes);
+  });
 });
